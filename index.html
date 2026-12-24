@@ -505,6 +505,14 @@
   messagingSenderId: "965020965533",
   appId: "1:965020965533:web:fb9e74bf232c0dfe6e5274",
   measurementId: "G-N8SQCSBT54"
+        let db = null;
+        let auth = null;
+        let currentUserId = null;
+        let activeRoomUnsub = null;
+        let currentRoomCode = null;
+        let isRoomHost = false;
+        let globalScores = [];
+        let leaderboardUnsub = null;
         };
 
         async function initFirebase() {
