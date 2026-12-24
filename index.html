@@ -506,16 +506,8 @@ const firebaseConfig = {
   appId: "1:965020965533:web:fb9e74bf232c0dfe6e5274",
   measurementId: "G-N8SQCSBT54"
 };
-      const fallbackFirebaseConfig = {
-            apiKey: "YOUR_ACTUAL_KEY",
-            authDomain: "YOUR_ACTUAL_DOMAIN",
-            projectId: "YOUR_ACTUAL_PROJECT_ID",
-            storageBucket: "YOUR_ACTUAL_BUCKET",
-            messagingSenderId: "YOUR_ACTUAL_SENDER_ID",
-            appId: "YOUR_ACTUAL_APP_ID"
-        };
-        const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : fallbackFirebaseConfig;
-
+    const fallbackFirebaseConfig = null;
+    const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : fallbackFirebaseConfig;
         let db = null;
         let auth = null;
         let currentUserId = null;
